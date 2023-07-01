@@ -5,4 +5,8 @@
 ![晕眩](https://github.com/hihippo/Portfolio/assets/138227235/0e7fcaf8-98c5-45b5-baa1-9b131566d06c)
 ![COUPIE](https://github.com/hihippo/Portfolio/assets/138227235/fdb907c6-2322-4a63-a1d2-f55aa92bfbdf)
 ![it-s-time-for-class](https://github.com/hihippo/Portfolio/assets/138227235/014184c3-279a-412c-849d-ef7c8358114d)
-![STATION](https://github.com/hihippo/Portfolio/assets/138227235/5d033e97-8351-49ba-981c-5f236ae6aa1e)
+![STATION](https://github.com/hihippo/Portfolio/assets/138227235/5d033e97-8351-49ba-981c-5f236ae6aa1e)  
+**作业目标**设计出一系列美式复古卡通GIF动图。  
+**重点**线条的运用，人物表情动态的体现，符合运动规律。  
+**难点**系列感的体现，运动速度的表现。需要逐帧绘画。  
+**亮点**画风简单、抽象。人物形象饱满。情景感较强。
