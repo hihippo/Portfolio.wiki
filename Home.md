@@ -18,8 +18,11 @@
 **重点**动态海报的表现张力和视觉冲击力，在海报基础上添加动画。  
 **难点**视觉吸引力，信息传递能力，恰到好处的运动规律，逐帧绘画。  
 **亮点**统一画风，叙事情节丰富。
-
-# 2023-04 [GIF动图](https://github.com/hihippo/Portfolio/wiki/GIf%E5%8A%A8%E5%9B%BE)
+# 2023-04 [GIF动图](https://github.com/hihippo/Portfolio/wiki/GIf%E5%8A%A8%E5%9B%BE)  
+**作业目标**设计出一系列美式复古卡通GIF动图。  
+**重点**线条的运用，人物表情动态的体现，符合运动规律。  
+**难点**系列感的体现，运动速度的表现。需要逐帧绘画。  
+**亮点**画风简单、抽象。人物形象饱满。情景感较强。
 # 2022-10 [海报：20大](https://github.com/hihippo/Portfolio/wiki/20%E5%A4%A7%E4%B8%BB%E9%A2%98%E6%B5%B7%E6%8A%A5)
 # 2023-05 [三维基础：武器制作](https://github.com/hihippo/Portfolio/wiki/%E4%B8%89%E7%BB%B4%E5%9F%BA%E7%A1%80)
 # 2023-03 [广播站工作牌设计](https://github.com/hihippo/Portfolio/wiki/%E5%B9%BF%E6%92%AD%E7%AB%99%E5%B7%A5%E4%BD%9C%E7%89%8C%E8%AE%BE%E8%AE%A1)
