@@ -69,7 +69,7 @@
 **Difficulty** The degree of precision of the parts part, whether the angle is appropriate when fitting the body, whether the size is in accordance with the body, whether the production order is appropriate, the use of facets and bodies.  
 **Highlights** Stronger integrity, no extra faces inside the object to reduce running pressure, proper insertion of edges, more delicate object.
 # 2023-03 [广播站工作牌设计](https://github.com/hihippo/Portfolio/wiki/%E5%B9%BF%E6%92%AD%E7%AB%99%E5%B7%A5%E4%BD%9C%E7%89%8C%E8%AE%BE%E8%AE%A1)  
-# 2023-09 [概念数字插画](https://github.com/hihippo/Portfolio/wiki/%E6%A6%82%E5%BF%B5%E6%95%B0%E5%AD%97%E6%8F%92%E7%94%BB%EF%BC%9A%E6%8B%BE%E9%81%97%E8%AE%B0-Conceptual-Digital-Illustration:-Gleanings)  
+# 2023-09 [概念数字插画：拾遗记 Conceptual Digital Illustration: Gleanings](https://github.com/hihippo/Portfolio/wiki/%E6%A6%82%E5%BF%B5%E6%95%B0%E5%AD%97%E6%8F%92%E7%94%BB%EF%BC%9A%E6%8B%BE%E9%81%97%E8%AE%B0-Conceptual-Digital-Illustration:-Gleanings)  
 **作业目标**使用电脑绘图软件工具制作的插画，使其更具有科技感和现代感，通过电子媒介的形式传播，充分展现了数字时代的优越性，建立完整的世界观，人物性格特征。  
 **重点**在于人物特征是否符合世界观，插画是否拥有故事感，摆脱了传统方式的束缚，能更自由地表达想要展示的形式与风格。  
 **难点**如何安排画面元素，平衡组合和创造视觉引导，色彩的搭配，明暗对比和色彩表现力，角色设计需要考虑外观特征，故事背景。  
