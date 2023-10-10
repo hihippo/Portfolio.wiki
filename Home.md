@@ -41,7 +41,7 @@
 **Focus** Expressive tension and visual impact of the dynamic poster, adding animation to the poster.  
 **Difficulty** Visual appeal, ability to convey information, just the right pattern of movement, frame-by-frame drawing.  
 **Highlights** Unified drawing style, rich narrative plot.
-# 2023-04 [GIF动图](https://github.com/hihippo/Portfolio/wiki/GIf%E5%8A%A8%E5%9B%BE)  
+# 2023-04 [GIF动图 GIF motion picture](https://github.com/hihippo/Portfolio/wiki/GIf%E5%8A%A8%E5%9B%BE-GIf-motion-picture)  
 **作业目标**设计出一系列美式复古卡通GIF动图。  
 **重点**线条的运用，人物表情动态的体现，符合运动规律。  
 **难点**系列感的体现，运动速度的表现。需要逐帧绘画。  
