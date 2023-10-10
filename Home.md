@@ -32,7 +32,7 @@
 **Focus** Visual presentation based on the flow of time, using graphic design for visual presentation and animation for technical production.  
 **Difficulties** Completeness of storytelling, smoothness of transitions, technical use of camera push, pull and pan.  
 **Highlights** Conveying the idea of recycling and sorting garbage for reuse is easier to understand than a static picture, and is more likely to make the viewer pause and explore something.
-# 2023-04 [动态海报：联合国17个可持续发展目标之陆地生物，水下生物，气候行动](https://github.com/hihippo/Portfolio/wiki/%E8%81%94%E5%90%88%E5%9B%BD17%E4%B8%AA%E5%8F%AF%E6%8C%81%E7%BB%AD%E5%8F%91%E5%B1%95%E7%9B%AE%E6%A0%87%E4%B9%8B%E9%99%86%E5%9C%B0%E7%94%9F%E7%89%A9%E3%80%81%E6%B0%B4%E4%B8%8B%E7%94%9F%E7%89%A9%E3%80%81%E6%B0%94%E5%80%99%E8%A1%8C%E5%8A%A8%E4%B8%BB%E9%A2%98%E5%8A%A8%E6%80%81%E6%B5%B7%E6%8A%A5)  
+# 2023-04 [动态海报：联合国17个可持续发展目标之陆地生物，水下生物，气候行动 Dynamic Poster: 17 UN Sustainable Development Goals for Terrestrial Organisms, Underwater Organisms, Climate Action](https://github.com/hihippo/Portfolio/wiki/%E8%81%94%E5%90%88%E5%9B%BD17%E4%B8%AA%E5%8F%AF%E6%8C%81%E7%BB%AD%E5%8F%91%E5%B1%95%E7%9B%AE%E6%A0%87%E4%B9%8B%E9%99%86%E5%9C%B0%E7%94%9F%E7%89%A9%E3%80%81%E6%B0%B4%E4%B8%8B%E7%94%9F%E7%89%A9%E3%80%81%E6%B0%94%E5%80%99%E8%A1%8C%E5%8A%A8%E4%B8%BB%E9%A2%98%E5%8A%A8%E6%80%81%E6%B5%B7%E6%8A%A5-Poster-on-the-theme-of-terrestrial-life,-underwater-life,-climate-action-of-the-17-United-Nations-Sustainable-Development-Goals-(SDGs))  
 **作业目标**宣传联合国17个可持续发展目标之陆地生物、水下生物和气候行动的动态海报。  
 **重点**动态海报的表现张力和视觉冲击力，在海报基础上添加动画。  
 **难点**视觉吸引力，信息传递能力，恰到好处的运动规律，逐帧绘画。  
