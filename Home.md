@@ -5,7 +5,11 @@
 **3.** 跳转繁琐，且无快速返回到原来的页面。  
 **重点**整体风格的统一，组件内容的规范，简约的卡片内容，页面设计的完整性。  
 **难点**页面布局逻辑性，图标内容的表达，品牌信息的传递，页面设计美化工作，用户体验感受。  
-**亮点**品牌信息合理化传递，图标设计更加美观且表意明确，简洁实用，品牌形象的突出。
+**亮点**品牌信息合理化传递，图标设计更加美观且表意明确，简洁实用，品牌形象的突出。  
+**Project Objective** Reformatting for the problems of the original version of the small program of Mountainism 1. old style, poor visual effect, the formation of the specification is not unified, the page is too simple and obsolete. 2. the formation of the lack of content, the layout is not rigorous enough, lack of attraction, is boring to use. 3. cumbersome jump, and no quick return to the original page.  
+**Focus** the unity of the overall style, component content specification, minimalist card content, the integrity of the page design.  
+**Difficulty** page layout logic, icon content expression, brand information delivery, page design beautification work, user experience feeling.  
+**Highlights** Rationalization of the brand message, icon design is more beautiful and clear, simple and practical, the brand image is prominent.
 # 2023-02 [信息设计：非物质文化遗产之戏剧](https://github.com/hihippo/Portfolio/wiki/%E4%BF%A1%E6%81%AF%E5%8F%AF%E8%A7%86%E5%8C%96-%E4%B8%AD%E5%9B%BD%E9%9D%9E%E7%89%A9%E8%B4%A8%E6%96%87%E5%8C%96%E9%81%97%E4%BA%A7%E6%88%8F%E5%89%A7)  
 **作业目标**   系列信息设计海报。通过利用图形图像方面的技术与方法，帮助人们理解和分析数据，以直观方式传达抽象信息。  
 **重点**   运用形象化方式把不易被理解的抽象信息直观地表现和传达出来，图像与文字的表现。  
