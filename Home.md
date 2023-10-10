@@ -45,7 +45,11 @@
 **作业目标**设计出一系列美式复古卡通GIF动图。  
 **重点**线条的运用，人物表情动态的体现，符合运动规律。  
 **难点**系列感的体现，运动速度的表现。需要逐帧绘画。  
-**亮点**画风简单、抽象。人物形象饱满。情景感较强。
+**亮点**画风简单、抽象。人物形象饱满。情景感较强。  
+**Assignment Objective** Design a series of American retro cartoon GIF motion pictures.  
+**Focus** The use of lines, the embodiment of character expression dynamics, in line with the laws of motion.  
+**Difficulty** The embodiment of the sense of series, the expression of the speed of movement. Need to draw frame by frame.  
+**Highlights** Simple and abstract drawing style. Characters are full. Strong sense of scene.
 # 2022-10 [海报：20大](https://github.com/hihippo/Portfolio/wiki/20%E5%A4%A7%E4%B8%BB%E9%A2%98%E6%B5%B7%E6%8A%A5)  
 **作业目标**：20大开幕，高举中国特色社会主义伟大旗帜，全面建设社会主义现代化国家而团结奋斗。作为一名青年大学生我应该用所学的知识去迎接20大的到来。  
   **重点**在于海报设计的组成要素和设计思维。左侧海报将主体字图形化，用质感表现出"跟党走"的决心与力量。右侧海报将建筑，雕塑剪影融合的整体效果体现。  
