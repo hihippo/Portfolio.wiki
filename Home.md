@@ -10,7 +10,7 @@
 **Focus** the unity of the overall style, component content specification, minimalist card content, the integrity of the page design.  
 **Difficulty** page layout logic, icon content expression, brand information delivery, page design beautification work, user experience feeling.  
 **Highlights** Rationalization of the brand message, icon design is more beautiful and clear, simple and practical, the brand image is prominent.
-# 2023-02 [信息设计：非物质文化遗产之戏剧](https://github.com/hihippo/Portfolio/wiki/%E4%BF%A1%E6%81%AF%E5%8F%AF%E8%A7%86%E5%8C%96-%E4%B8%AD%E5%9B%BD%E9%9D%9E%E7%89%A9%E8%B4%A8%E6%96%87%E5%8C%96%E9%81%97%E4%BA%A7%E6%88%8F%E5%89%A7)  
+# 2023-02 [信息设计：非物质文化遗产之戏剧](https://github.com/hihippo/Portfolio/wiki/%E4%BF%A1%E6%81%AF%E5%8F%AF%E8%A7%86%E5%8C%96-%E4%B8%AD%E5%9B%BD%E9%9D%9E%E7%89%A9%E8%B4%A8%E6%96%87%E5%8C%96%E9%81%97%E4%BA%A7%E6%88%8F%E5%89%A7-Information-Visualization-Chinese-Intangible-Cultural-Heritage-Drama)  
 **作业目标**   系列信息设计海报。通过利用图形图像方面的技术与方法，帮助人们理解和分析数据，以直观方式传达抽象信息。  
 **重点**   运用形象化方式把不易被理解的抽象信息直观地表现和传达出来，图像与文字的表现。  
 **难点**   通过梳理数据构建图形，通过图形构建符号，通过符号传递信息。信息量庞大，信息的梳理，海报的设计与排版，风格调性的统一。  
