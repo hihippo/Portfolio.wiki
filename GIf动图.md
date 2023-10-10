@@ -9,4 +9,8 @@
 **作业目标**设计出一系列美式复古卡通GIF动图。  
 **重点**线条的运用，人物表情动态的体现，符合运动规律。  
 **难点**系列感的体现，运动速度的表现。需要逐帧绘画。  
-**亮点**画风简单、抽象。人物形象饱满。情景感较强。
+**亮点**画风简单、抽象。人物形象饱满。情景感较强。  
+**Assignment Objective** Design a series of American retro cartoon GIF motion pictures.  
+**Focus** The use of lines, the embodiment of character expression dynamics, in line with the laws of motion.  
+**Difficulty** The embodiment of the sense of series, the expression of the speed of movement. Need to draw frame by frame.  
+**Highlights** Simple and abstract drawing style. Characters are full. Strong sense of scene.
