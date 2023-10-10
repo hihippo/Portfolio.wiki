@@ -27,7 +27,11 @@
 **作业目标**从环保理念出发，以垃圾分类为主题，对垃圾分类相关知识进行动态图形设计。  
 **重点**基于时间流动的视觉表现，视觉表现上使用平面设计，技术上使用动画制作。  
 **难点**故事叙述完整性，转场流畅性，镜头推拉摇移的技术使用。  
-**亮点**传递垃圾回收分类再利用的观念，相比于静态图更容易被理解，更容易使观众停顿下来并探索一些东西。
+**亮点**传递垃圾回收分类再利用的观念，相比于静态图更容易被理解，更容易使观众停顿下来并探索一些东西。  
+**Objective of the assignment** Dynamic graphic design based on the concept of environmental protection, with the theme of waste classification and knowledge related to waste classification.  
+**Focus** Visual presentation based on the flow of time, using graphic design for visual presentation and animation for technical production.  
+**Difficulties** Completeness of storytelling, smoothness of transitions, technical use of camera push, pull and pan.  
+**Highlights** Conveying the idea of recycling and sorting garbage for reuse is easier to understand than a static picture, and is more likely to make the viewer pause and explore something.
 # 2023-04 [动态海报：联合国17个可持续发展目标之陆地生物，水下生物，气候行动](https://github.com/hihippo/Portfolio/wiki/%E8%81%94%E5%90%88%E5%9B%BD17%E4%B8%AA%E5%8F%AF%E6%8C%81%E7%BB%AD%E5%8F%91%E5%B1%95%E7%9B%AE%E6%A0%87%E4%B9%8B%E9%99%86%E5%9C%B0%E7%94%9F%E7%89%A9%E3%80%81%E6%B0%B4%E4%B8%8B%E7%94%9F%E7%89%A9%E3%80%81%E6%B0%94%E5%80%99%E8%A1%8C%E5%8A%A8%E4%B8%BB%E9%A2%98%E5%8A%A8%E6%80%81%E6%B5%B7%E6%8A%A5)  
 **作业目标**宣传联合国17个可持续发展目标之陆地生物、水下生物和气候行动的动态海报。  
 **重点**动态海报的表现张力和视觉冲击力，在海报基础上添加动画。  
