@@ -59,7 +59,7 @@
 **Focus** ：is on the components of the poster design and design thinking. The left side of the poster graphicizes the main character and uses texture to show the determination and strength of "Follow the Party". The right side of the poster is a fusion of architectural and sculptural silhouettes to create an overall effect.  
 **Challenge**：It is about was how to combine the 20 patterns and characters organically to create a poster with practical value. In the left poster, the word "go" is connected with the party emblem and the national flag, successfully combining graphics and text. The silhouette on the right side of the poster reflects the relationship between the front and back of the poster.  
 **Highlights**： The composition is stable and harmonious, the subject matter is prominent, and the visual center is strong and rhythmic.  
-# 2023-05 [三维基础：武器制作 Three-dimensional fundamentals: weapons production](https://github.com/hihippo/Portfolio/wiki/%E4%B8%89%E7%BB%B4%E5%9F%BA%E7%A1%80)  
+# 2023-05 [三维基础：武器制作 Three-dimensional fundamentals: weapons production](https://github.com/hihippo/Portfolio/wiki/%E4%B8%89%E7%BB%B4%E5%9F%BA%E7%A1%80-3D-Foundation)  
 **作业目标**使用Maya建出一款武器。  
 **重点**Maya基本功能的使用，三维图形的运用。制作模型的完整程度，精细程度。  
 **难点**零件部分精密程度，贴合主体时的角度是否得当，大小是否符合主体，制作顺序是否恰当，面片和体的运用。  
