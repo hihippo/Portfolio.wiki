@@ -1,4 +1,4 @@
-#  2023-06 [小程序改版升级：山野主义 Small program upgrade revision: mountain doctrine](https://github.com/hihippo/Portfolio/wiki/%E4%BF%A1%E6%81%AF%E5%8F%AF%E8%A7%86%E5%8C%96-%E4%B8%AD%E5%9B%BD%E9%9D%9E%E7%89%A9%E8%B4%A8%E6%96%87%E5%8C%96%E9%81%97%E4%BA%A7%E6%88%8F%E5%89%A7-Information-Visualization-Chinese-Intangible-Cultural-Heritage-Drama)  
+#  2023-06 [小程序改版升级：山野主义 Small program upgrade revision: mountain doctrine](https://github.com/hihippo/Portfolio/wiki/%E5%B1%B1%E9%87%8E%E4%B8%BB%E4%B9%89%E5%B0%8F%E7%A8%8B%E5%BA%8F%E6%94%B9%E7%89%88%E8%AE%BE%E8%AE%A1-Mountainism-small-program-redesign)  
 **项目目标**针对山野主义原版小程序问题进行改版    
 **1.** 风格老旧，视觉效果较差，组建规范不统一，页面过于简单陈旧。  
 **2.** 组建内容缺少，布局不够严谨，缺乏吸引力，是用起来枯燥乏味。  
