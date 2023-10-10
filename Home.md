@@ -1,5 +1,4 @@
-#  2023-06 [小程序改版升级：山野主义  
-Small program upgrade revision: mountain doctrine](https://github.com/hihippo/Portfolio/wiki/山野主义小程序改版设计)  
+#  2023-06 [小程序改版升级：山野主义 Small program upgrade revision: mountain doctrine](https://github.com/hihippo/Portfolio/wiki/山野主义小程序改版设计)  
 **项目目标**针对山野主义原版小程序问题进行改版    
 **1.** 风格老旧，视觉效果较差，组建规范不统一，页面过于简单陈旧。  
 **2.** 组建内容缺少，布局不够严谨，缺乏吸引力，是用起来枯燥乏味。  
