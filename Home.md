@@ -37,7 +37,17 @@
 **难点**零件部分精密程度，贴合主体时的角度是否得当，大小是否符合主体，制作顺序是否恰当，面片和体的运用。  
 **亮点**完整性较强，物体内部无多余的面，减轻运行压力，边线插入得当，物体较为精美。
 # 2023-03 [广播站工作牌设计](https://github.com/hihippo/Portfolio/wiki/%E5%B9%BF%E6%92%AD%E7%AB%99%E5%B7%A5%E4%BD%9C%E7%89%8C%E8%AE%BE%E8%AE%A1)  
-# 2023-09 [概念数字插画](https://github.com/hihippo/Portfolio/wiki/%E6%A6%82%E5%BF%B5%E6%95%B0%E5%AD%97%E6%8F%92%E7%94%BB)
+# 2023-09 [概念数字插画](https://github.com/hihippo/Portfolio/wiki/%E6%A6%82%E5%BF%B5%E6%95%B0%E5%AD%97%E6%8F%92%E7%94%BB)  
+作业目标使用电脑绘图软件工具制作的插画，使其更具有科技感和现代感，通过电子媒介的形式传播，充分展现了数字时代的优越性，建立完整的世界观，人物性格特征。
+重点在于人物特征是否符合世界观，插画是否拥有故事感，摆脱了传统方式的束缚，能更自由地表达想要展示的形式与风格。
+难点如何安排画面元素，平衡组合和创造视觉引导，色彩的搭配，明暗对比和色彩表现力，角色设计需要考虑外观特征，故事背景。
+亮点完成度较高，能够明确感受到世界观与人物性格，角色设计外观特征表现力强。
+Objective of Assignment Illustrations produced using computer graphics software tools to make them more technological and modern, disseminated through the form of electronic media, fully demonstrating the superiority of the digital age, establishing a complete worldview, character traits.
+Focus on whether the character traits are in line with the worldview, whether the illustration possesses a sense of story, free from the constraints of the traditional way, and able to express more freely the form and style they want to show.
+Difficulty How to arrange the elements of the picture, balance the combination and create visual guidance, color matching, contrast between light and dark and color expression, character design needs to consider the appearance characteristics, story background.
+Highlights A high degree of completion, a clear sense of worldview and characterization, and expressive character design appearance features.
+
+
 
 
 
