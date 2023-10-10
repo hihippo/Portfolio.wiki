@@ -23,7 +23,7 @@
 **Focus** Use visualization to visually represent and communicate abstract information that is not easily understood, images and text.  
 **Difficulty** Constructs graphs by combing data, constructs symbols through graphs, and conveys information through symbols. Huge amount of information, combing of information, design and layout of posters, unification of style and tone.  
 **Highlights** The visual presentation of graphical information allows the information to help readers understand the content more quickly. Rich dramatic illustrations are utilized to enhance the poster's wholeness and interactivity.
-# 2023-03 [动态图形设计：废物乐园](https://github.com/hihippo/Portfolio/wiki/%E5%8A%A8%E6%80%81%E5%9B%BE%E5%BD%A2-%E5%BA%9F%E7%89%A9%E4%B9%90%E5%9B%AD)  
+# 2023-03 [动态图形设计：废物乐园 Motion Graphic Design: Waste Land](https://github.com/hihippo/Portfolio/wiki/%E5%8A%A8%E6%80%81%E5%9B%BE%E5%BD%A2-%E5%BA%9F%E7%89%A9%E4%B9%90%E5%9B%AD)  
 **作业目标**从环保理念出发，以垃圾分类为主题，对垃圾分类相关知识进行动态图形设计。  
 **重点**基于时间流动的视觉表现，视觉表现上使用平面设计，技术上使用动画制作。  
 **难点**故事叙述完整性，转场流畅性，镜头推拉摇移的技术使用。  
