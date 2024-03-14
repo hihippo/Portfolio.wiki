@@ -41,15 +41,6 @@
 **Focus** Expressive tension and visual impact of the dynamic poster, adding animation to the poster.  
 **Difficulty** Visual appeal, ability to convey information, just the right pattern of movement, frame-by-frame drawing.  
 **Highlights** Unified drawing style, rich narrative plot.
-# 2023-04 [GIF动图 GIF motion picture](https://github.com/hihippo/Portfolio/wiki/GIf%E5%8A%A8%E5%9B%BE-GIf-motion-picture)  
-**作业目标**设计出一系列美式复古卡通GIF动图。  
-**重点**线条的运用，人物表情动态的体现，符合运动规律。  
-**难点**系列感的体现，运动速度的表现。需要逐帧绘画。  
-**亮点**画风简单、抽象。人物形象饱满。情景感较强。  
-**Assignment Objective** Design a series of American retro cartoon GIF motion pictures.  
-**Focus** The use of lines, the embodiment of character expression dynamics, in line with the laws of motion.  
-**Difficulty** The embodiment of the sense of series, the expression of the speed of movement. Need to draw frame by frame.  
-**Highlights** Simple and abstract drawing style. Characters are full. Strong sense of scene.
 # 2022-10 [海报：20大 Poster: Top 20](https://github.com/hihippo/Portfolio/wiki/20%E5%A4%A7%E4%B8%BB%E9%A2%98%E6%B5%B7%E6%8A%A5-Top-20-Thematic-Posters)  
 **作业目标**：20大开幕，高举中国特色社会主义伟大旗帜，全面建设社会主义现代化国家而团结奋斗。作为一名青年大学生我应该用所学的知识去迎接20大的到来。  
   **重点**在于海报设计的组成要素和设计思维。左侧海报将主体字图形化，用质感表现出"跟党走"的决心与力量。右侧海报将建筑，雕塑剪影融合的整体效果体现。  
@@ -79,7 +70,10 @@
 **Difficulty** How to arrange the elements of the picture, balance the combination and create visual guidance, color matching, contrast between light and dark and color expression, character design needs to consider the appearance characteristics, story background.  
 **Highlights** A high degree of completion, a clear sense of worldview and characterization, and expressive character design appearance features.
 # 2023-09 [图标设计](https://github.com/hihippo/Portfolio/wiki/%E5%9B%BE%E6%A0%87%E8%AE%BE%E8%AE%A1)
- **亮点**信息图形化，准确表达图形含义，屏显准确。形式与笔画的简洁，去繁从简，去除了多余的细节。通过对图标的访问情况，保证了图标的可识别性和可用性。保证了图标大小粗细情况，情感特征，基本形状的统一性。
+**作业目标**传达信息、强化品牌形象、提升用户体验，并具备视觉吸引力。需要综合考虑这些因素，创作出简洁、准确、易识别、美观且具有个性的图标作品。  
+**亮点**信息图形化，准确表达图形含义，屏显准确。形式与笔画的简洁，去繁从简，去除了多余的细节。通过对图标的访问情况，保证了图标的可识别性和可用性。保证了图标大小粗细情况，情感特征，基本形状的统一性。  
+**难点**在于简洁而准确的表达、高度的视觉识别度、创意与原创性，以及色彩和构图的平衡。需要在这些方面不断摸索和实践，才能创作出优秀的图标作品。  
+# 2023-09 [多媒体视觉设计]()
 
 
 
