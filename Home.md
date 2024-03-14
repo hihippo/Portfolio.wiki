@@ -78,7 +78,7 @@
 **Focus** on whether the character traits are in line with the worldview, whether the illustration possesses a sense of story, free from the constraints of the traditional way, and able to express more freely the form and style they want to show.  
 **Difficulty** How to arrange the elements of the picture, balance the combination and create visual guidance, color matching, contrast between light and dark and color expression, character design needs to consider the appearance characteristics, story background.  
 **Highlights** A high degree of completion, a clear sense of worldview and characterization, and expressive character design appearance features.
-
+# 2023-09 [图标设计]()
 
 
 
