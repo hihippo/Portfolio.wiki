@@ -79,6 +79,7 @@
 **Difficulty** How to arrange the elements of the picture, balance the combination and create visual guidance, color matching, contrast between light and dark and color expression, character design needs to consider the appearance characteristics, story background.  
 **Highlights** A high degree of completion, a clear sense of worldview and characterization, and expressive character design appearance features.
 # 2023-09 [图标设计](https://github.com/hihippo/Portfolio/wiki/%E5%9B%BE%E6%A0%87%E8%AE%BE%E8%AE%A1)
+ **亮点**信息图形化，准确表达图形含义，屏显准确。形式与笔画的简洁，去繁从简，去除了多余的细节。通过对图标的访问情况，保证了图标的可识别性和可用性。保证了图标大小粗细情况，情感特征，基本形状的统一性。
 
 
 
