@@ -79,7 +79,7 @@
 **Difficulty** How to arrange the elements of the picture, balance the combination and create visual guidance, color matching, contrast between light and dark and color expression, character design needs to consider the appearance characteristics, story background.  
 **Highlights** A high degree of completion, a clear sense of worldview and characterization, and expressive character design appearance features.
 # 2023-11https://github.com/hihippo/Portfolio/wiki/%E5%9B%BE%E6%A0%87%E8%AE%BE%E8%AE%A1
-
+#https://github.com/hihippo/Portfolio/wiki/20%E5%A4%A7%E4%B8%BB%E9%A2%98%E6%B5%B7%E6%8A%A5-Top-20-Thematic-Posters
 
 
 
