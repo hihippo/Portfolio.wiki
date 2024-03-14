@@ -1,4 +1,4 @@
-#  2023-06 [小程序改版升级：山野主义 Small program upgrade revision: mountain doctrine](https://github.com/hihippo/Portfolio/wiki/%E5%B1%B1%E9%87%8E%E4%B8%BB%E4%B9%89%E5%B0%8F%E7%A8%8B%E5%BA%8F%E6%94%B9%E7%89%88%E8%AE%BE%E8%AE%A1-Mountainism-small-program-redesign)  
+#  2023-06 [小程序改版升级：山野主义](https://github.com/hihippo/Portfolio/wiki/%E5%B1%B1%E9%87%8E%E4%B8%BB%E4%B9%89%E5%B0%8F%E7%A8%8B%E5%BA%8F%E6%94%B9%E7%89%88%E8%AE%BE%E8%AE%A1-Mountainism-small-program-redesign)  
 **项目目标**针对山野主义原版小程序问题进行改版    
 **1.** 风格老旧，视觉效果较差，组建规范不统一，页面过于简单陈旧。  
 **2.** 组建内容缺少，布局不够严谨，缺乏吸引力，是用起来枯燥乏味。  
@@ -10,7 +10,7 @@
 **Focus** the unity of the overall style, component content specification, minimalist card content, the integrity of the page design.  
 **Difficulty** page layout logic, icon content expression, brand information delivery, page design beautification work, user experience feeling.  
 **Highlights** Rationalization of the brand message, icon design is more beautiful and clear, simple and practical, the brand image is prominent.
-# 2023-02 [信息设计：非物质文化遗产之戏剧 Information Design: Theater of Intangible Cultural Heritage](https://github.com/hihippo/Portfolio/wiki/%E4%BF%A1%E6%81%AF%E5%8F%AF%E8%A7%86%E5%8C%96-%E4%B8%AD%E5%9B%BD%E9%9D%9E%E7%89%A9%E8%B4%A8%E6%96%87%E5%8C%96%E9%81%97%E4%BA%A7%E6%88%8F%E5%89%A7-Information-Visualization-Chinese-Intangible-Cultural-Heritage-Drama)  
+# 2023-02 [信息设计：非物质文化遗产之戏剧](https://github.com/hihippo/Portfolio/wiki/%E4%BF%A1%E6%81%AF%E5%8F%AF%E8%A7%86%E5%8C%96-%E4%B8%AD%E5%9B%BD%E9%9D%9E%E7%89%A9%E8%B4%A8%E6%96%87%E5%8C%96%E9%81%97%E4%BA%A7%E6%88%8F%E5%89%A7-Information-Visualization-Chinese-Intangible-Cultural-Heritage-Drama)  
 **作业目标**   系列信息设计海报。通过利用图形图像方面的技术与方法，帮助人们理解和分析数据，以直观方式传达抽象信息。  
 **重点**   运用形象化方式把不易被理解的抽象信息直观地表现和传达出来，图像与文字的表现。  
 **难点**   通过梳理数据构建图形，通过图形构建符号，通过符号传递信息。信息量庞大，信息的梳理，海报的设计与排版，风格调性的统一。  
@@ -23,7 +23,7 @@
 **Focus** Use visualization to visually represent and communicate abstract information that is not easily understood, images and text.  
 **Difficulty** Constructs graphs by combing data, constructs symbols through graphs, and conveys information through symbols. Huge amount of information, combing of information, design and layout of posters, unification of style and tone.  
 **Highlights** The visual presentation of graphical information allows the information to help readers understand the content more quickly. Rich dramatic illustrations are utilized to enhance the poster's wholeness and interactivity.
-# 2023-03 [动态图形设计：废物乐园 Motion Graphic Design: Waste Land](https://github.com/hihippo/Portfolio/wiki/%E5%8A%A8%E6%80%81%E5%9B%BE%E5%BD%A2-%E5%BA%9F%E7%89%A9%E4%B9%90%E5%9B%AD-Motion-Graphics-Waste-Land)  
+# 2023-03 [动态图形设计：废物乐园](https://github.com/hihippo/Portfolio/wiki/%E5%8A%A8%E6%80%81%E5%9B%BE%E5%BD%A2-%E5%BA%9F%E7%89%A9%E4%B9%90%E5%9B%AD-Motion-Graphics-Waste-Land)  
 **作业目标**从环保理念出发，以垃圾分类为主题，对垃圾分类相关知识进行动态图形设计。  
 **重点**基于时间流动的视觉表现，视觉表现上使用平面设计，技术上使用动画制作。  
 **难点**故事叙述完整性，转场流畅性，镜头推拉摇移的技术使用。  
@@ -32,7 +32,7 @@
 **Focus** Visual presentation based on the flow of time, using graphic design for visual presentation and animation for technical production.  
 **Difficulties** Completeness of storytelling, smoothness of transitions, technical use of camera push, pull and pan.  
 **Highlights** Conveying the idea of recycling and sorting garbage for reuse is easier to understand than a static picture, and is more likely to make the viewer pause and explore something.
-# 2023-04 [动态海报：联合国17个可持续发展目标之陆地生物，水下生物，气候行动 Dynamic Poster: 17 UN Sustainable Development Goals for Terrestrial Organisms, Underwater Organisms, Climate Action](https://github.com/hihippo/Portfolio/wiki/%E8%81%94%E5%90%88%E5%9B%BD17%E4%B8%AA%E5%8F%AF%E6%8C%81%E7%BB%AD%E5%8F%91%E5%B1%95%E7%9B%AE%E6%A0%87%E4%B9%8B%E9%99%86%E5%9C%B0%E7%94%9F%E7%89%A9%E3%80%81%E6%B0%B4%E4%B8%8B%E7%94%9F%E7%89%A9%E3%80%81%E6%B0%94%E5%80%99%E8%A1%8C%E5%8A%A8%E4%B8%BB%E9%A2%98%E5%8A%A8%E6%80%81%E6%B5%B7%E6%8A%A5-Poster-on-the-theme-of-terrestrial-life,-underwater-life,-climate-action-of-the-17-United-Nations-Sustainable-Development-Goals-(SDGs))  
+# 2023-04 [动态海报：联合国17个可持续发展目标之陆地生物，水下生物，气候行动](https://github.com/hihippo/Portfolio/wiki/%E8%81%94%E5%90%88%E5%9B%BD17%E4%B8%AA%E5%8F%AF%E6%8C%81%E7%BB%AD%E5%8F%91%E5%B1%95%E7%9B%AE%E6%A0%87%E4%B9%8B%E9%99%86%E5%9C%B0%E7%94%9F%E7%89%A9%E3%80%81%E6%B0%B4%E4%B8%8B%E7%94%9F%E7%89%A9%E3%80%81%E6%B0%94%E5%80%99%E8%A1%8C%E5%8A%A8%E4%B8%BB%E9%A2%98%E5%8A%A8%E6%80%81%E6%B5%B7%E6%8A%A5-Poster-on-the-theme-of-terrestrial-life,-underwater-life,-climate-action-of-the-17-United-Nations-Sustainable-Development-Goals-(SDGs))  
 **作业目标**宣传联合国17个可持续发展目标之陆地生物、水下生物和气候行动的动态海报。  
 **重点**动态海报的表现张力和视觉冲击力，在海报基础上添加动画。  
 **难点**视觉吸引力，信息传递能力，恰到好处的运动规律，逐帧绘画。  
@@ -41,7 +41,7 @@
 **Focus** Expressive tension and visual impact of the dynamic poster, adding animation to the poster.  
 **Difficulty** Visual appeal, ability to convey information, just the right pattern of movement, frame-by-frame drawing.  
 **Highlights** Unified drawing style, rich narrative plot.
-# 2022-10 [海报：20大 Poster: Top 20](https://github.com/hihippo/Portfolio/wiki/20%E5%A4%A7%E4%B8%BB%E9%A2%98%E6%B5%B7%E6%8A%A5-Top-20-Thematic-Posters)  
+# 2022-10 [海报：20大](https://github.com/hihippo/Portfolio/wiki/20%E5%A4%A7%E4%B8%BB%E9%A2%98%E6%B5%B7%E6%8A%A5-Top-20-Thematic-Posters)  
 **作业目标**：20大开幕，高举中国特色社会主义伟大旗帜，全面建设社会主义现代化国家而团结奋斗。作为一名青年大学生我应该用所学的知识去迎接20大的到来。  
   **重点**在于海报设计的组成要素和设计思维。左侧海报将主体字图形化，用质感表现出"跟党走"的决心与力量。右侧海报将建筑，雕塑剪影融合的整体效果体现。  
 **挑战**在于如何将20大图案文字有机结合，设计出具有实用价值的海报。左侧海报中"走"与党徽、国旗相连接，成功结合图形与文字。右侧海报剪影前后关系的体现。  
@@ -50,7 +50,7 @@
 **Focus** ：is on the components of the poster design and design thinking. The left side of the poster graphicizes the main character and uses texture to show the determination and strength of "Follow the Party". The right side of the poster is a fusion of architectural and sculptural silhouettes to create an overall effect.  
 **Challenge**：It is about was how to combine the 20 patterns and characters organically to create a poster with practical value. In the left poster, the word "go" is connected with the party emblem and the national flag, successfully combining graphics and text. The silhouette on the right side of the poster reflects the relationship between the front and back of the poster.  
 **Highlights**： The composition is stable and harmonious, the subject matter is prominent, and the visual center is strong and rhythmic.  
-# 2023-05 [三维基础：武器制作 Three-dimensional fundamentals: weapons production](https://github.com/hihippo/Portfolio/wiki/%E4%B8%89%E7%BB%B4%E5%9F%BA%E7%A1%80-3D-Foundation)  
+# 2023-05 [三维基础：武器制作](https://github.com/hihippo/Portfolio/wiki/%E4%B8%89%E7%BB%B4%E5%9F%BA%E7%A1%80-3D-Foundation)  
 **作业目标**使用Maya建出一款武器。  
 **重点**Maya基本功能的使用，三维图形的运用。制作模型的完整程度，精细程度。  
 **难点**零件部分精密程度，贴合主体时的角度是否得当，大小是否符合主体，制作顺序是否恰当，面片和体的运用。  
@@ -59,8 +59,8 @@
 **Focus** Use of basic Maya functions, 3D graphics. The degree of completeness and refinement of the model.  
 **Difficulty** The degree of precision of the parts part, whether the angle is appropriate when fitting the body, whether the size is in accordance with the body, whether the production order is appropriate, the use of facets and bodies.  
 **Highlights** Stronger integrity, no extra faces inside the object to reduce running pressure, proper insertion of edges, more delicate object.
-# 2023-03 [广播站工作牌设计 Design of work plates for broadcasting stations](https://github.com/hihippo/Portfolio/wiki/%E5%B9%BF%E6%92%AD%E7%AB%99%E5%B7%A5%E4%BD%9C%E7%89%8C%E8%AE%BE%E8%AE%A1-Design-of-work-plates-for-broadcasting-stations)  
-# 2023-09 [概念数字插画：拾遗记 Conceptual Digital Illustration: Gleanings](https://github.com/hihippo/Portfolio/wiki/%E6%A6%82%E5%BF%B5%E6%95%B0%E5%AD%97%E6%8F%92%E7%94%BB%EF%BC%9A%E6%8B%BE%E9%81%97%E8%AE%B0-Conceptual-Digital-Illustration:-Gleanings)  
+# 2023-03 [广播站工作牌设计](https://github.com/hihippo/Portfolio/wiki/%E5%B9%BF%E6%92%AD%E7%AB%99%E5%B7%A5%E4%BD%9C%E7%89%8C%E8%AE%BE%E8%AE%A1-Design-of-work-plates-for-broadcasting-stations)  
+# 2023-09 [概念数字插画：拾遗记](https://github.com/hihippo/Portfolio/wiki/%E6%A6%82%E5%BF%B5%E6%95%B0%E5%AD%97%E6%8F%92%E7%94%BB%EF%BC%9A%E6%8B%BE%E9%81%97%E8%AE%B0-Conceptual-Digital-Illustration:-Gleanings)  
 **作业目标**使用电脑绘图软件工具制作的插画，使其更具有科技感和现代感，通过电子媒介的形式传播，充分展现了数字时代的优越性，建立完整的世界观，人物性格特征。  
 **重点**在于人物特征是否符合世界观，插画是否拥有故事感，摆脱了传统方式的束缚，能更自由地表达想要展示的形式与风格。  
 **难点**如何安排画面元素，平衡组合和创造视觉引导，色彩的搭配，明暗对比和色彩表现力，角色设计需要考虑外观特征，故事背景。  
