@@ -31,7 +31,7 @@
  **原型设计：**  
  制作了低保真和高保真原型，确保可以更直观了解设计方案。舍弃了响应式设计，小孩子体量较小，较大设备在线下使用不便，进行了单一的手机移动端设计。 
 # 2024-03[XD_100设计师训练计划](https://github.com/hihippo/Portfolio/wiki/XD_100%E8%AE%BE%E8%AE%A1%E5%B8%88%E8%AE%AD%E7%BB%83%E8%AE%A1%E5%88%92)
-# 2024-04[AIGC——Midjouney](https://github.com/hihippo/Portfolio/wiki/XD_100%E8%AE%BE%E8%AE%A1%E5%B8%88%E8%AE%AD%E7%BB%83%E8%AE%A1%E5%88%92)
+# 2024-04[AIGC——Midjouney](https://github.com/hihippo/Portfolio/wiki#2024-04aigcmidjouney)
 #  2023-06 [小程序改版升级：山野主义](https://github.com/hihippo/Portfolio/wiki/%E5%B1%B1%E9%87%8E%E4%B8%BB%E4%B9%89%E5%B0%8F%E7%A8%8B%E5%BA%8F%E6%94%B9%E7%89%88%E8%AE%BE%E8%AE%A1-Mountainism-small-program-redesign)  
 ## *设计流程*  
 **需求分析**  
