@@ -86,6 +86,7 @@
 视觉性图标传达信息、强化品牌形象、提升用户体验，并具备视觉吸引力。需要综合考虑这些因素，创作出简洁、准确、易识别、美观且具有个性的图标作品。 
 # 2024-03 [多媒体视觉设计](https://github.com/hihippo/Portfolio/wiki/%E5%A4%9A%E5%AA%92%E4%BD%93%E8%A7%86%E8%A7%89%E8%AE%BE%E8%AE%A1)  
 # 2023-02 [信息设计：非物质文化遗产之戏剧](https://github.com/hihippo/Portfolio/wiki/%E4%BF%A1%E6%81%AF%E5%8F%AF%E8%A7%86%E5%8C%96-%E4%B8%AD%E5%9B%BD%E9%9D%9E%E7%89%A9%E8%B4%A8%E6%96%87%E5%8C%96%E9%81%97%E4%BA%A7%E6%88%8F%E5%89%A7-Information-Visualization-Chinese-Intangible-Cultural-Heritage-Drama)    
+图表信息的直观展示使信息能够帮助读者更快速理解内容。运用了丰富的戏剧插画，增强海报整体性与互动性。    
 # 2022-10 [海报：20大](https://github.com/hihippo/Portfolio/wiki/20%E5%A4%A7%E4%B8%BB%E9%A2%98%E6%B5%B7%E6%8A%A5-Top-20-Thematic-Posters)  
 # 2023-05 [三维基础：武器制作](https://github.com/hihippo/Portfolio/wiki/%E4%B8%89%E7%BB%B4%E5%9F%BA%E7%A1%80-3D-Foundation)  
 # 2023-03 [广播站工作牌设计](https://github.com/hihippo/Portfolio/wiki/%E5%B9%BF%E6%92%AD%E7%AB%99%E5%B7%A5%E4%BD%9C%E7%89%8C%E8%AE%BE%E8%AE%A1-Design-of-work-plates-for-broadcasting-stations)  
