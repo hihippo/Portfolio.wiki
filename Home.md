@@ -1,6 +1,7 @@
 # 2024-12 [运动类主题系列插画](https://github.com/hihippo/Portfolio/wiki/%E8%BF%90%E5%8A%A8%E7%B1%BB%E4%B8%BB%E9%A2%98%E7%B3%BB%E5%88%97%E6%8F%92%E7%94%BB)
 # 2023-12 [影视创作——白色的旅程](https://github.com/hihippo/Portfolio/wiki/%E5%BD%B1%E8%A7%86%E5%88%9B%E4%BD%9C%E2%80%94%E7%99%BD%E8%89%B2%E7%9A%84%E6%97%85%E7%A8%8B) 
-# 2025-03 [东周楚文化纹样动态海报 粒子叙事设计](https://github.com/hihippo/Portfolio/wiki/%E4%B8%9C%E5%91%A8%E6%A5%9A%E6%96%87%E5%8C%96%E7%BA%B9%E6%A0%B7%E5%8A%A8%E6%80%81%E6%B5%B7%E6%8A%A5-%E7%B2%92%E5%AD%90%E5%8F%99%E4%BA%8B%E8%AE%BE%E8%AE%A1)  
+# 2025-03 [东周楚文化纹样动态海报 粒子叙事设计](https://github.com/hihippo/Portfolio/wiki/%E4%B8%9C%E5%91%A8%E6%A5%9A%E6%96%87%E5%8C%96%E7%BA%B9%E6%A0%B7%E5%8A%A8%E6%80%81%E6%B5%B7%E6%8A%A5-%E7%B2%92%E5%AD%90%E5%8F%99%E4%BA%8B%E8%AE%BE%E8%AE%A1)    
+基于对东周楚人生死观念的纹样设计，旨在将楚人对生命、巫术和美学以视觉化方式传达给受众，提高公众对传统文化的价值认同与情感共鸣。本设计从乐生和事死两个方面进行深入研究，主视觉内容方面提取了20余种的文物进行设计，对它们加以数字化动势处理，以动态海报+粒子叙事的效果呈现，
 # 2023-12 [交互界面设计](https://github.com/hihippo/Portfolio/wiki/%E4%BA%A4%E4%BA%92%E7%95%8C%E9%9D%A2%E8%AE%BE%E8%AE%A1)  
 # 2024-04[AIGC——Midjouney](https://github.com/hihippo/Portfolio/wiki/AIGC%E2%80%94%E2%80%94Midjouney)
 #  2023-06 [运动类主题系列插画](https://github.com/hihippo/Portfolio/wiki/%E8%BF%90%E5%8A%A8%E7%B1%BB%E4%B8%BB%E9%A2%98%E7%B3%BB%E5%88%97%E6%8F%92%E7%94%BB)   
