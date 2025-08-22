@@ -81,7 +81,8 @@
 综合考虑用户界面设计、交互设计、视觉设计等多个方面进行优化，全面提升山野主义小程序整体设计水平。  
 
 
-# 2023-09 [图标设计](https://github.com/hihippo/Portfolio/wiki/%E5%9B%BE%E6%A0%87%E8%AE%BE%E8%AE%A1)
+# 2023-09 [图标设计](https://github.com/hihippo/Portfolio/wiki/%E5%9B%BE%E6%A0%87%E8%AE%BE%E8%AE%A1)  
+视觉性图标传达信息、强化品牌形象、提升用户体验，并具备视觉吸引力。需要综合考虑这些因素，创作出简洁、准确、易识别、美观且具有个性的图标作品。 
 # 2024-03 [多媒体视觉设计](https://github.com/hihippo/Portfolio/wiki/%E5%A4%9A%E5%AA%92%E4%BD%93%E8%A7%86%E8%A7%89%E8%AE%BE%E8%AE%A1)  
 # 2023-02 [信息设计：非物质文化遗产之戏剧](https://github.com/hihippo/Portfolio/wiki/%E4%BF%A1%E6%81%AF%E5%8F%AF%E8%A7%86%E5%8C%96-%E4%B8%AD%E5%9B%BD%E9%9D%9E%E7%89%A9%E8%B4%A8%E6%96%87%E5%8C%96%E9%81%97%E4%BA%A7%E6%88%8F%E5%89%A7-Information-Visualization-Chinese-Intangible-Cultural-Heritage-Drama)   
 # 2023-03 [动态图形设计：废物乐园](https://github.com/hihippo/Portfolio/wiki/%E5%8A%A8%E6%80%81%E5%9B%BE%E5%BD%A2-%E5%BA%9F%E7%89%A9%E4%B9%90%E5%9B%AD-Motion-Graphics-Waste-Land)   
