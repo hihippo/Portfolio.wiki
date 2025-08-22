@@ -36,7 +36,8 @@
 
 # 2024-04 [AIGC——Midjouney](https://github.com/hihippo/Portfolio/wiki/AIGC%E2%80%94%E2%80%94Midjouney)
 #  2023-06 [运动类主题系列插画](https://github.com/hihippo/Portfolio/wiki/%E8%BF%90%E5%8A%A8%E7%B1%BB%E4%B8%BB%E9%A2%98%E7%B3%BB%E5%88%97%E6%8F%92%E7%94%BB)   
-**作业目标**本系列插画旨在突破传统运动题材的静态表现，通过“大透视”的震撼视角和“高饱和”的强烈色彩，捕捉并放大游泳、举重、乒乓球三项运动中瞬间爆发的动能、力量与激情。我们不仅描绘运动，更希望让观众能“感受”到水流的速度、杠铃的重量和乒乓球飞旋的轨迹，营造出一种身临其境、血脉偾张的视觉体验。  
+**作业目标**  
+本系列插画旨在突破传统运动题材的静态表现，通过“大透视”的震撼视角和“高饱和”的强烈色彩，捕捉并放大游泳、举重、乒乓球三项运动中瞬间爆发的动能、力量与激情。我们不仅描绘运动，更希望让观众能“感受”到水流的速度、杠铃的重量和乒乓球飞旋的轨迹，营造出一种身临其境、血脉偾张的视觉体验。  
 #  2023-06 [小程序改版升级：山野主义](https://github.com/hihippo/Portfolio/wiki/%E5%B1%B1%E9%87%8E%E4%B8%BB%E4%B9%89%E5%B0%8F%E7%A8%8B%E5%BA%8F%E6%94%B9%E7%89%88%E8%AE%BE%E8%AE%A1-Mountainism-small-program-redesign)  
 # 2023-09 [图标设计](https://github.com/hihippo/Portfolio/wiki/%E5%9B%BE%E6%A0%87%E8%AE%BE%E8%AE%A1)
 # 2024-03 [多媒体视觉设计](https://github.com/hihippo/Portfolio/wiki/%E5%A4%9A%E5%AA%92%E4%BD%93%E8%A7%86%E8%A7%89%E8%AE%BE%E8%AE%A1)  
